@@ -1,0 +1,2 @@
+# MATEMATIKA-DISKRIT
+Matematika diskrit
